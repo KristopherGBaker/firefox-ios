@@ -125,7 +125,7 @@
 "Settings.Appearance.NavigationToolbar.Description.v145" = "Změní tlačítko uprostřed panelu nástrojů.";
 
 /* Section header title in Appearance settings that configures the middle button of the bottom toolbar. */
-"Settings.Appearance.NavigationToolbar.SectionHeader.v145" = "Tlačítko na nástrojové liště";
+"Settings.Appearance.NavigationToolbar.SectionHeader.v145" = "Tlačítko na panelu nástrojů";
 
 /* Default section header title under page zoom settings. Indicates the default value for all websites */
 "Settings.Appearance.Zoom.Default.Title.v140" = "Výchozí";
@@ -353,7 +353,7 @@
 "Settings.Summarize.GesturesSection.FooterTitle.v142" = "Pro zobrazení souhrnu stránky zatřeste zařízením ze strany na stranu.";
 
 /* This is the title for the setting that toggles the Shake Gesture feature under the Summarize settings section. */
-"Settings.Summarize.GesturesSection.ShakeGestureTitle.v142" = "Zatřeste pro shrnutí";
+"Settings.Summarize.GesturesSection.ShakeGestureTitle.v142" = "Zatřesení pro shrnutí";
 
 /* This is the section title for the gestures features under the Summarize settings section. */
 "Settings.Summarize.GesturesSection.Title.v142" = "Gesta";

@@ -40,6 +40,12 @@
 /* On error page, this is the text on a button that will try to load the page again. */
 "NativeErrorPage.ButtonLabel.v155" = "Tentar Novamente";
 
+/* On error page, message shown when the app can't connect because cellular data is turned off for the app and explaining to the user how to troubleshoot. %@ is the app name (e.g. Firefox). */
+"NativeErrorPage.CellularDataRestricted.Description.v156" = "Ligue-se ao Wi-Fi ou aceda às Definições do iOS e ative os dados móveis para %@.";
+
+/* On error page, title shown when the app can't connect because cellular data is turned off for this specific app in iOS settings. %@ is the app name (e.g. Firefox). */
+"NativeErrorPage.CellularDataRestricted.TitleLabel.v156" = "Os dados móveis estão desativados para %@.";
+
 /* On error page, this is the description for a generic error. %@ is the site url. */
 "NativeErrorPage.GenericError.Description.v134" = "O proprietário de %@ não o configurou corretamente e não foi possível criar uma ligação segura.";
 
@@ -83,7 +89,7 @@
 "NativeErrorPage.Wayback.Error.SearchWayback.v155" = "Ver Versão Arquivada";
 
 /* Title of the error page when the app is unable to connect to the server and will show a wayback fallback. */
-"NativeErrorPage.Wayback.Error.Title.v154" = "Incapaz de conectar";
+"NativeErrorPage.Wayback.Error.Title.v154" = "Incapaz de ligar";
 
 /* Accessibility hint read by VoiceOver describing what happens when the 'Check for earlier version' button is clicked. */
 "NativeErrorPage.Wayback.Error.WaybackButtonA11yHint.v154" = "Procura uma versão arquivada desta página no Wayback Machine.";
